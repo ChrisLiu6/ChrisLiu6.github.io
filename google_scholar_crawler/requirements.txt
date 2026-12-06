@@ -1,2 +1,4 @@
 jsonpickle>=3.0.0
 scholarly>=1.7.0
+# bibtexparser 2.x (2026-09-08) removed bibtexparser.bibdatabase, which scholarly 1.7.x imports
+bibtexparser<2
